@@ -1,0 +1,93 @@
+4) “Trusted by” & Feature Cards (glassmorphic)
+
+“Trusted by Melbourne renovators” strip with monochrome logo placeholders.
+
+Three glass cards (rounded 16–20px, hairline border, translucent background):
+
+Never Miss a Lead — Instant SMS + email follow-ups when you’re on site.
+
+Bookings on Autopilot — We turn interest into confirmed quote appointments.
+
+Proven ROI — One extra job can repay a year of service.
+
+No thick borders, no heavy icon color floods. Use small line icons inside keycap chips.
+
+5) Results Section (like Cluely’s stat blocks)
+
+Darker slate band (not pure black/navy). Three stat cards with soft glow:
+
++37% more bookings
+
+0 missed leads
+
+3–7 extra quote appointments
+
+One centered short testimonial in a translucent card beneath.
+
+6) How It Works (3 clean steps)
+
+Three evenly spaced, minimal tiles with icons:
+1) Capture — We catch calls, forms, and messages instantly.
+2) Follow Up — AI receptionist replies within minutes via SMS/email to qualify.
+3) Book It — Qualified leads are pushed to your calendar as quote appointments.
+Add tiny footnote: Works with your site, Facebook leads, and Google Forms.
+
+7) Pilot Offer Block (Cluely tone, not salesy)
+
+Two-column glass card on a very light tinted background:
+
+Head: Get 5 Booked Quotes in 7 Days (Pilot)
+
+Bullets:
+
+Free setup of AI receptionist + follow-up flows
+
+Blitz your old enquiries to recover lost jobs
+
+Live dashboard + calendar integration
+
+Right: simple embedded form (Name, Phone, Suburb, Specialty, Ideal Timing) with gold CTA: Book a Demo.
+
+8) Pricing (simple, elegant)
+
+Single Done-For-You plan card (glass, hairline border). Room for monthly price and inclusions list. Small subtext: Pause/cancel anytime. No lock-in.
+
+9) FAQ (minimal accordion)
+
+4–6 concise items. Clean chevrons, smooth expand/collapse. Keep the copy terse and matter-of-fact.
+
+10) Footer
+
+Slim, calm. Links (Privacy, Terms, Contact), ABN placeholder, secondary Book a Demo. No heavy backgrounds.
+
+11) Motion & Interaction Specs
+
+Parallax float on hero badges (2–4px drift).
+
+Card hover: lift 2–3px + subtle shadow increase.
+
+Anchor scroll: smooth, 400–500ms.
+
+Button hover: slight scale (1.02) + inner shadow.
+
+Performance: lightweight assets, no video bg, no auto-playing carousels.
+
+12) Accessibility & Polish
+
+Contrast AA+ on text/buttons.
+
+Focus states on links/buttons.
+
+Alt text on decorative images as empty; descriptive on UI mocks.
+
+Tight copy line lengths (~55–70ch). Keep all text short, confident, and specific—no fluff.
+
+13) Hard “Do Nots”
+
+Do not use stock people photos or generic gradient blobs.
+
+Do not overuse bright yellow; keep gold to CTAs/highlights.
+
+Do not add extra sections beyond the structure above.
+
+Do not output mismatched icon sets.
